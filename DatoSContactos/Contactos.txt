@@ -1,0 +1,8 @@
+
+Nombre: Pepito
+Apellido: Perez
+Fecha de nacimiento: 02/12/2000
+Dirección: Cra 65 #123-12
+Teléfono: 3124567890
+Correo: pepito@gmail.com
+-------------------------

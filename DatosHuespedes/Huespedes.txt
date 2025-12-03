@@ -1,0 +1,8 @@
+Nombre Huesped: Pepito perez
+Habitacion: 1
+Dia ingreso: 2025-11-04
+Dia de Salida: 2025-12-02
+Cantidad de dias: 28
+Costo: 1400000
+-----------------
+Total costo huespedes: 1400000

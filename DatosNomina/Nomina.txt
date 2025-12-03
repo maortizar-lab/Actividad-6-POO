@@ -1,0 +1,23 @@
+Nombre = Pepito
+Apellidos = Perez
+Cargo = DIRECTIVO
+Género = MASCULINO
+Salario = $50000.0
+Días trabajados = 20
+Otros ingresos = $75000.0
+Pagos salud = $120000.0
+Aportes pensiones = $90000.0
+---------
+
+Nombre = Maria
+Apellidos = Caro
+Cargo = ESTRATÉGICO
+Género = FEMENINO
+Salario = $100000.0
+Días trabajados = 25
+Otros ingresos = $102000.0
+Pagos salud = $150000.0
+Aportes pensiones = $200000.0
+---------
+
+Total nómina = $3,117,000.00
